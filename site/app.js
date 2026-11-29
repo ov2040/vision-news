@@ -23,7 +23,7 @@ async function getJSON(path) {
 
 /* ------------------------------------------------------------ وضع الفريق
    المختص يرى الأخبار والخلاصة فقط. أدوات التشغيل (المراجعة، المصادر، الإدارة، حالات التأكيد)
-   تظهر في «وضع الفريق»، ويُفعَّل من أسفل الصفحة أو تلقائيًا عند دخول الإدارة. */
+   تظهر في «وضع الفريق»، وهو مخفي عن العموم: يُفعَّل بفتح الرابط ‎#/team‎ أو تلقائيًا عند دخول الإدارة (#/admin). */
 const TEAM_KEY = "vn-team";
 function isTeam() {
   try { const v = localStorage.getItem(TEAM_KEY); return v === "1" || (v !== "0" && hasAdminToken()); } catch { return false; }
@@ -525,6 +525,7 @@ async function loadUncertain() { return S.uncertain || (S.uncertain = await getJ
 const VIEWS = { admin: viewAdmin, home: viewHome, news: viewNews, taxonomy: viewTaxonomy, analysis: viewAnalysis, legislation: viewLegislation, reports: viewReports, review: viewReview, sources: viewSources, about: viewAbout };
 async function route() {
   const [path, qs] = (location.hash.slice(2) || "").split("?");
+  if (path === "team") { try { localStorage.setItem(TEAM_KEY, "1"); } catch {} location.replace("#/"); return; }
   const isP = /^p\/P\d\d$/.test(path || "");
   const name = isP ? "taxonomy" : VIEWS[path] ? path : "home";
   applyMode();
