@@ -52,7 +52,8 @@ jobs:
       - name: الذكاء الاصطناعي (يعمل فقط إن أُضيف مفتاح في الأسرار)
         if: github.event_name != 'push'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AI_MODEL: ${{ vars.AI_MODEL }}
           AI_MAX_ITEMS: ${{ vars.AI_MAX_ITEMS }}
@@ -61,7 +62,8 @@ jobs:
       - name: الزبدة التحريرية بالذكاء الاصطناعي (اختياري)
         if: github.event_name != 'push'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AI_MODEL: ${{ vars.AI_MODEL }}
         run: python scripts/summarize.py

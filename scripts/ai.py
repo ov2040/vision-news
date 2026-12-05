@@ -1,8 +1,10 @@
 """التصنيف الاختياري بالذكاء الاصطناعي — للأخبار «المحتملة» (uncertain) فقط.
 
-لا يعمل إلا إذا أُضيف أحد المفتاحين في أسرار GitHub:
-  ANTHROPIC_API_KEY   (النموذج الافتراضي AI_MODEL=claude-haiku-5-5)
-  OPENAI_API_KEY      (النموذج الافتراضي AI_MODEL=gpt-5-mini)
+لا يعمل إلا إذا أُضيف مفتاح في أسرار GitHub:
+  AI_API_KEY      مفتاح أي مزوّد متوافق مع واجهة chat/completions
+  AI_BASE_URL     (اختياري) عنوان واجهة المزوّد، الافتراضي https://api.openai.com/v1
+  AI_MODEL        (اختياري) اسم النموذج، الافتراضي gpt-5-mini
+  (يُقبل OPENAI_API_KEY بديلًا عن AI_API_KEY للتوافق)
 بدون مفتاح يخرج دون أي أثر، وتبقى الأخبار المحتملة في قائمة «بحاجة لتأكيد».
 
 ما يُرسل: العنوان والمقتطف القصير فقط. حد أقصى للتشغيلة: AI_MAX_ITEMS (افتراضيًا 40).
@@ -28,11 +30,11 @@ REVIEW_CONF = 0.5
 
 
 def provider() -> tuple[str, str, str] | None:
-    if os.getenv("ANTHROPIC_API_KEY"):
-        return "anthropic", os.environ["ANTHROPIC_API_KEY"], os.getenv("AI_MODEL", "claude-haiku-5-5")
-    if os.getenv("OPENAI_API_KEY"):
-        return "openai", os.environ["OPENAI_API_KEY"], os.getenv("AI_MODEL", "gpt-5-mini")
-    return None
+    key = os.getenv("AI_API_KEY") or os.getenv("OPENAI_API_KEY")
+    if not key:
+        return None
+    base = (os.getenv("AI_BASE_URL") or "https://api.openai.com/v1").rstrip("/")
+    return base, key, os.getenv("AI_MODEL") or "gpt-5-mini"
 
 
 def taxonomy_prompt() -> str:
@@ -56,14 +58,8 @@ SYSTEM = """أنت محلل في مديرية رؤية عُمان 2040. لكل �
 {{"results":[{{"i":0,"relevant":true,"priority":"P06","indicators":["I19"],"confidence":0.8,"note":"جملة قصيرة بالعربية تشرح الربط"}}]}}"""
 
 
-def call(kind: str, key: str, model: str, system: str, user: str) -> str:
-    if kind == "anthropic":
-        r = requests.post("https://api.anthropic.com/v1/messages", timeout=120, headers={
-            "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-            json={"model": model, "max_tokens": 2000, "system": system, "messages": [{"role": "user", "content": user}]})
-        r.raise_for_status()
-        return "".join(b.get("text", "") for b in r.json().get("content", []))
-    r = requests.post("https://api.openai.com/v1/chat/completions", timeout=120, headers={
+def call(base: str, key: str, model: str, system: str, user: str) -> str:
+    r = requests.post(f"{base}/chat/completions", timeout=120, headers={
         "Authorization": f"Bearer {key}"}, json={"model": model, "response_format": {"type": "json_object"},
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
     r.raise_for_status()
