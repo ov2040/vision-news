@@ -59,6 +59,8 @@ def repo(tmp_path, monkeypatch):
         def raise_for_status(self): pass
     monkeypatch.setattr(collect, "get", lambda url, verify=True: Resp(RSS))
     monkeypatch.setattr(collect, "fetch_body", lambda url: "")
+    # البيانات التجريبية مؤرخة نوفمبر 2026: نُلغي حد «أقدم من 14 يومًا» داخل الاختبار فقط حتى لا يفشل بمرور الوقت
+    monkeypatch.setattr(collect, "MAX_AGE_DAYS", 100000)
     return tmp_path, collect, build, ai, common
 
 
