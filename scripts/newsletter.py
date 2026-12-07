@@ -78,56 +78,118 @@ def parse_recipients(raw: str, valid: set) -> tuple[list, list]:
 
 
 # ---------------------------------------------------------------- الصياغة
-def link_html(a: dict, meta: dict) -> str:
-    src = a.get("pub") or next((s["nameAr"] for s in meta["sources"] if s["id"] == a["s"]), a["s"])
+# تصميم البريد: عمود واحد بعرض 600، كل الكتل محاذاة يمين، الخبر الواحد يظهر مرة واحدة
+# (يُجمع الخبر نفسه من عدة صحف/لغتين في سطر واحد مع «+N مصادر»، ولا يتكرر بين الأولويات).
+PURPLE, INK, MUTED, LINE, SOFT = "#3f3566", "#1f1d2b", "#7a7790", "#ebe9f2", "#f6f5fa"
+MAX_EVENTS = 5
+
+
+def src_name(a: dict, meta: dict) -> str:
+    return a.get("pub") or next((s["nameAr"] for s in meta["sources"] if s["id"] == a["s"]), a["s"])
+
+
+def ar_date(d: str) -> str:
+    months = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
+    try:
+        x = date.fromisoformat(d)
+        return f"{x.day} {months[x.month - 1]}"
+    except Exception:
+        return d
+
+
+def title_html(a: dict) -> str:
+    """العنوان العربي كما هو؛ الإنجليزي معزول الاتجاه حتى لا تنقلب علامات الترقيم، مع بقاء الحافة اليمنى موحدة."""
+    t = e(a["t"])
+    if a.get("lang") == "en":
+        t = f'<span dir="ltr" style="unicode-bidi:isolate">{t}</span>'
     host = (urlsplit(a["u"]).hostname or "").removeprefix("www.")
-    title = e(a["t"])
-    if not host or "news.google." in host:  # رابط وسيط: يُحذف ويبقى المصدر
-        return f'<span style="color:#1f1d2b">{title}</span><br><span style="color:#777;font-size:12px">{e(src)} · {a["d"]}</span>'
-    return (f'<a href="{e(a["u"])}" style="color:#1f1d2b;text-decoration:none">{title}</a>'
-            f'<br><span style="color:#777;font-size:12px">{e(src)} · {e(host)} · {a["d"]}</span>')
+    if host and "news.google." not in host:  # الروابط الوسيطة تُحذف ويبقى المصدر
+        return f'<a href="{e(a["u"])}" style="color:{INK};text-decoration:none;font-weight:bold">{t}</a>'
+    return f'<span style="color:{INK};font-weight:bold">{t}</span>'
+
+
+def events(items: list) -> list[list]:
+    """تجميع الأخبار المتطابقة ثم ترتيبها: المراسيم والقرارات أولًا، ثم الأكثر مصادر، ثم الأحدث."""
+    from newstype import cluster
+    groups = cluster(items)
+    for g in groups:
+        g.sort(key=lambda a: (a.get("lang") != "ar", TYPE_ORDER.index(a.get("ty", "other")) if a.get("ty", "other") in TYPE_ORDER else 9))
+    # المراسيم والقرارات أولًا، ثم الأخبار العربية (فالنسخة الإنجليزية من الخبر نفسه تنزل تحتها)، ثم الأكثر مصادر، ثم النوع، ثم الأحدث
+    rank = lambda g: (g[0].get("ty") not in ("decree", "decision"), g[0].get("lang") != "ar", -len({a["s"] for a in g}),
+                      TYPE_ORDER.index(g[0].get("ty", "other")) if g[0].get("ty", "other") in TYPE_ORDER else 9,
+                      "".join(chr(0x10FFFF - ord(c)) for c in max(a["d"] for a in g)))
+    return sorted(groups, key=rank)
+
+
+def event_row(g: list, meta: dict) -> str:
+    lead = g[0]
+    ty = meta["types"].get(lead.get("ty", "other"), {"icon": "•", "label": ""})
+    others = len({a["s"] for a in g}) - 1
+    extra = f' · <span style="color:{PURPLE}">+{others} {"مصدر" if others == 1 else "مصادر"}</span>' if others > 0 else ""
+    return (f'<tr><td style="padding:10px 0;border-bottom:1px solid {LINE};text-align:right">'
+            f'<div style="font-size:15px;line-height:1.65">{title_html(lead)}</div>'
+            f'<div style="font-size:12px;color:{MUTED};margin-top:3px">{ty["icon"]} {e(ty["label"])} · {e(src_name(lead, meta))} · {ar_date(lead["d"])}{extra}</div>'
+            f'</td></tr>')
+
+
+def change_pill(n: int, prev: int) -> str:
+    if prev == n:
+        return f'<span style="color:{MUTED};font-size:12px">= كالأسبوع السابق</span>'
+    up = n > prev
+    color = "#1d7a4f" if up else "#b3412e"
+    return f'<span style="color:{color};font-size:12px;white-space:nowrap">{"▲" if up else "▼"} {abs(n - prev)} عن الأسبوع السابق</span>'
 
 
 def digest_html(dg: dict, by_id: dict, meta: dict) -> str:
-    # الخلاصة بالقواعد = عناوين الأخبار نفسها، فلا تُكرر في البريد؛ تظهر فقط الخلاصة التحريرية (الذكاء الاصطناعي)
+    # تظهر فقط الخلاصة التحريرية (الذكاء الاصطناعي)؛ الخلاصة بالقواعد هي العناوين نفسها فلا تُكرر
     if not dg or not dg.get("bullets") or dg.get("source") != "ai":
         return ""
-    rows = []
-    for b in dg["bullets"][:6]:
-        icon = meta["types"].get(b.get("type") or "", {}).get("icon", "•") if b.get("type") else "•"
-        srcs = []
-        for rid in b.get("refs", [])[:3]:
-            a = by_id.get(rid)
-            if a:
-                srcs.append(e(a.get("pub") or next((s["nameAr"] for s in meta["sources"] if s["id"] == a["s"]), "")))
-        rows.append(f'<li style="margin:0 0 8px">{icon} {e(b["text"])}'
-                    + (f'<span style="color:#888;font-size:12px"> — {"، ".join(dict.fromkeys(srcs))}</span>' if srcs else "") + "</li>")
-    return f'<ul style="padding:0 18px 0 0;margin:6px 0 4px">{"".join(rows)}</ul>'
+    rows = "".join(f'<li style="margin:0 0 6px">{e(b["text"])}</li>' for b in dg["bullets"][:5])
+    return (f'<div style="background:{SOFT};border-right:3px solid {PURPLE};padding:10px 14px;margin:8px 0 4px;font-size:14px;line-height:1.7">'
+            f'<div style="font-weight:bold;color:{PURPLE};margin-bottom:4px">الخلاصة</div><ul style="margin:0;padding:0 18px 0 0">{rows}</ul></div>')
 
 
-def section(code: str, meta: dict, report: dict, arts: list, by_id: dict) -> tuple[str, str, int]:
+def assign(arts: list, show: list[str]) -> dict[str, list]:
+    """كل خبر في قسم واحد فقط: أول أولوية له من بين الأولويات المعروضة."""
+    out = {c: [] for c in show}
+    for a in arts:
+        c = next((x for x in a["p"] if x in out), None)
+        if c:
+            out[c].append(a)
+    return out
+
+
+def section(code: str, items: list, meta: dict, report: dict, by_id: dict, cap: int, n_all: int | None = None) -> tuple[str, str, int]:
     pr = next(p for p in report["priorities"] if p["code"] == code)
-    items = [a for a in arts if code in a["p"]]
-    items.sort(key=lambda a: (TYPE_ORDER.index(a.get("ty", "other")) if a.get("ty", "other") in TYPE_ORDER else 9, a["d"]))
-    name = pr["nameAr"]
+    name, n = pr["nameAr"], (n_all if n_all is not None else len(items))
+    head = (f'<tr><td style="padding:26px 0 6px;text-align:right">'
+            f'<div style="font-size:17px;font-weight:bold;color:{PURPLE}">{e(name)}</div>'
+            f'<div style="margin-top:3px"><span style="font-size:12px;color:{MUTED}">{code} · {n} خبر · </span>{change_pill(n, pr["prev"])}</div>'
+            f'</td></tr>')
     if not items:
-        return (f'<h3 style="margin:22px 0 4px;color:#3f3566;font-size:16px">{code} — {e(name)}</h3>'
-                f'<p style="color:#888;margin:0">لم تُرصد أخبار لهذه الأولوية هذا الأسبوع.</p>',
-                f"\n{code} — {name}\nلم تُرصد أخبار هذا الأسبوع.\n", 0)
+        return (head + f'<tr><td style="color:{MUTED};font-size:14px;padding:4px 0 0">لم تُرصد أخبار لهذه الأولوية هذا الأسبوع.</td></tr>',
+                f"\n■ {name} ({code})\nلم تُرصد أخبار هذا الأسبوع.\n", 0)
+    gs = events(items)
+    rows = "".join(event_row(g, meta) for g in gs[:cap])
+    more = (f'<tr><td style="padding:10px 0 0;font-size:13px;text-align:right"><a href="{SITE_URL}#/p/{code}?per={report["id"]}" '
+            f'style="color:{PURPLE};font-weight:bold;text-decoration:none">كل أخبار الأولوية ({n}) ←</a></td></tr>') if n > min(cap, len(gs)) else ""
+    dg = digest_html(pr.get("digest"), by_id, meta)
+    html_ = head + (f'<tr><td>{dg}</td></tr>' if dg else "") + rows + more
+    t = [f"\n■ {name} ({code}) — {n} خبر"]
+    if dg:
+        t += [f"• {b['text']}" for b in pr["digest"]["bullets"][:5]]
+    t += [f"- {g[0]['t']} ({src_name(g[0], meta)}، {g[0]['d']})" + (f" +{len({a['s'] for a in g}) - 1} مصادر" if len(g) > 1 else "") for g in gs[:cap]]
+    return html_, "\n".join(t) + "\n", n
+
+
+def overview(show_n: list[tuple], report: dict) -> str:
     rows = "".join(
-        f'<tr><td style="padding:7px 0;border-bottom:1px solid #eee;font-size:14px;line-height:1.6">'
-        f'<span style="color:#3f3566;font-size:12px">{meta["types"][a.get("ty", "other")]["icon"]} {e(meta["types"][a.get("ty", "other")]["label"])}</span><br>'
-        f'{link_html(a, meta)}</td></tr>' for a in items[:MAX_PER_PRIORITY])
-    more = f'<p style="font-size:12px;color:#777">و{len(items) - MAX_PER_PRIORITY} أخبار أخرى في <a href="{SITE_URL}#/p/{code}?per={report["id"]}" style="color:#665893">صفحة الأولوية</a>.</p>' if len(items) > MAX_PER_PRIORITY else ""
-    h = (f'<h3 style="margin:24px 0 2px;color:#3f3566;font-size:16px">{code} — {e(name)} '
-         f'<span style="color:#888;font-weight:normal;font-size:13px">({len(items)} خبر، الأسبوع السابق {pr["prev"]})</span></h3>'
-         + (f'<p style="margin:6px 0 2px;font-weight:bold;font-size:14px">الخلاصة:</p>{digest_html(pr.get("digest"), by_id, meta)}' if digest_html(pr.get("digest"), by_id, meta) else "") +
-         f'<p style="margin:10px 0 2px;font-weight:bold;font-size:14px">الأخبار:</p><table width="100%" cellpadding="0" cellspacing="0">{rows}</table>{more}')
-    t = [f"\n{code} — {name} ({len(items)} خبر)"]
-    if (pr.get("digest") or {}).get("source") == "ai":
-        t += [f"• {b['text']}" for b in pr["digest"]["bullets"][:6]]
-    t += ["الأخبار:"] + [f"- {a['t']} ({a.get('pub') or a['s']}، {a['d']})" for a in items[:MAX_PER_PRIORITY]]
-    return h, "\n".join(t) + "\n", len(items)
+        f'<tr><td style="padding:6px 0;border-bottom:1px solid {LINE};font-size:13px;text-align:right">{e(name)}</td>'
+        f'<td style="padding:6px 8px;border-bottom:1px solid {LINE};font-size:13px;text-align:center;font-weight:bold;width:44px">{n}</td>'
+        f'<td style="padding:6px 0;border-bottom:1px solid {LINE};text-align:left;width:120px">{change_pill(n, prev)}</td></tr>'
+        for name, n, prev in show_n)
+    return (f'<tr><td style="padding:8px 0 0"><div style="font-size:14px;font-weight:bold;margin-bottom:4px">نظرة سريعة على الأولويات</div>'
+            f'<table width="100%" cellpadding="0" cellspacing="0" role="presentation">{rows}</table></td></tr>')
 
 
 def render(meta: dict, report: dict, arts: list, codes: list[str], preview_note: str = "") -> tuple[str, str, str, int]:
@@ -135,43 +197,59 @@ def render(meta: dict, report: dict, arts: list, codes: list[str], preview_note:
     all_codes = [p["code"] for p in meta["priorities"]]
     everyone = codes == ["ALL"]
     show = all_codes if everyone else [c for c in all_codes if c in codes]
-    parts, texts, total = [], [], 0
+    legis_ids = {a["id"] for a in arts if a.get("ty") in ("decree", "decision") and set(a["p"]) & set(show)}
+    buckets = assign([a for a in arts if a["id"] not in legis_ids or not everyone], show)
+    cap = MAX_EVENTS if len(show) > 2 else MAX_EVENTS * 2
+    parts, texts, total, silent, ov = [], [], 0, [], []
     for c in show:
-        h, t, n = section(c, meta, report, arts, by_id)
-        if everyone and n == 0:
+        pr = next(p for p in report["priorities"] if p["code"] == c)
+        n_all = sum(1 for a in arts if c in a["p"])
+        ov.append((pr["nameAr"], n_all, pr["prev"]))
+        if everyone and not buckets[c]:
+            if n_all == 0:
+                silent.append(pr["nameAr"])
             continue
+        h, t, n = section(c, buckets[c], meta, report, by_id, cap, n_all)
         parts.append(h)
         texts.append(t)
-        total += n
-    legis = [a for a in arts if a.get("ty") in ("decree", "decision") and (everyone or set(a["p"]) & set(show))]
-    legis_html = ""
+    total = len({a["id"] for a in arts if set(a["p"]) & set(show)})
+
+    legis_html, legis_txt = "", ""
+    legis = [a for a in arts if a["id"] in legis_ids]
     if legis:
-        legis_html = ('<h2 style="font-size:17px;margin:22px 0 6px;color:#1f1d2b">📜 المراسيم والقرارات</h2><table width="100%" cellpadding="0" cellspacing="0">'
-                      + "".join(f'<tr><td style="padding:6px 0;border-bottom:1px solid #eee;font-size:14px">{link_html(a, meta)}</td></tr>' for a in legis[:10])
-                      + "</table>")
-    overall = ""
-    if everyone and digest_html(report.get("digest"), by_id, meta):
-        overall = (f'<h2 style="font-size:17px;margin:18px 0 6px;color:#1f1d2b">الخلاصة العامة</h2>'
-                   f'{digest_html(report.get("digest"), by_id, meta)}')
+        gs = events(legis)
+        legis_html = (f'<tr><td style="padding:22px 0 4px;text-align:right"><div style="font-size:17px;font-weight:bold;color:{INK}">📜 المراسيم والقرارات</div></td></tr>'
+                      + "".join(event_row(g, meta) for g in gs[:8]))
+        legis_txt = "\n■ المراسيم والقرارات\n" + "\n".join(f"- {g[0]['t']} ({src_name(g[0], meta)})" for g in gs[:8]) + "\n"
+
+    overall = digest_html(report.get("digest"), by_id, meta) if everyone else ""
     label = report["label"]
     names = "، ".join(next(p["nameAr"] for p in meta["priorities"] if p["code"] == c) for c in show) if not everyone else "كل الأولويات"
     subject = f"رصد الرؤية | {('أولوية ' + names) if len(show) == 1 else 'النشرة الأسبوعية'} | {label}"
-    note = f'<div style="background:#fff3d6;padding:10px 14px;border-radius:8px;margin-bottom:14px;font-size:13px">{preview_note}</div>' if preview_note else ""
-    body = f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"></head>
-<body style="margin:0;background:#f4f3f8;font-family:Tahoma,Arial,sans-serif;direction:rtl;text-align:right">
-<table width="100%" cellpadding="0" cellspacing="0" style="background:#f4f3f8"><tr><td align="center" style="padding:18px 8px">
-<table width="640" cellpadding="0" cellspacing="0" style="max-width:640px;width:100%;background:#ffffff;border-radius:10px">
-<tr><td style="background:#3f3566;color:#ffffff;padding:18px 24px;border-radius:10px 10px 0 0">
-  <div style="font-size:19px;font-weight:bold">رصد الرؤية — النشرة الأسبوعية</div>
-  <div style="font-size:13px;opacity:.85">الرصد الإخباري لرؤية عُمان 2040 · {e(label)}</div></td></tr>
-<tr><td style="padding:18px 24px;color:#1f1d2b;font-size:14px;line-height:1.7">
-{note}<p style="margin:0 0 6px">الأولويات في هذه النشرة: <b>{e(names)}</b> — {total} خبرًا مرتبطًا بالرؤية هذا الأسبوع.</p>
-{overall}{legis_html}{''.join(parts)}
-<p style="margin:26px 0 0;font-size:12px;color:#888;border-top:1px solid #eee;padding-top:12px">
-نشرة آلية من «رصد الرؤية»: تُجمع الأخبار من المصادر العُمانية والعالمية وتُصنّف وفق أولويات رؤية عُمان 2040. الروابط تفتح الخبر في موقع الصحيفة الأصلية.
-للاطلاع على كل الأخبار: <a href="{SITE_URL}" style="color:#665893">{e(SITE_URL)}</a></p>
-</td></tr></table></td></tr></table></body></html>"""
-    text = f"رصد الرؤية — النشرة الأسبوعية ({label})\nالأولويات: {names}\n" + "".join(texts) + f"\n{SITE_URL}\n"
+    note = (f'<tr><td style="background:#fff3d6;padding:10px 14px;border-radius:6px;font-size:13px;line-height:1.7">{preview_note}</td></tr>'
+            f'<tr><td style="height:12px"></td></tr>') if preview_note else ""
+    prev_total = report.get("prevTotal")
+    lead_line = (f'<b style="font-size:22px;color:{PURPLE}">{total}</b> خبرًا مرتبطًا بالرؤية هذا الأسبوع'
+                 + (f' · {change_pill(total, prev_total)}' if isinstance(prev_total, int) and everyone else ""))
+    silent_html = (f'<tr><td style="padding:14px 0 0;font-size:13px;color:{MUTED};text-align:right">لم تُرصد أخبار هذا الأسبوع لـ: {e("، ".join(silent))}</td></tr>') if silent else ""
+    body = f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body dir="rtl" style="margin:0;padding:0;background:#f1f0f5;font-family:Tahoma,'Segoe UI',Arial,sans-serif;direction:rtl;text-align:right;color:{INK}">
+<table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="background:#f1f0f5"><tr><td align="center" style="padding:16px 8px">
+<table width="600" cellpadding="0" cellspacing="0" role="presentation" dir="rtl" style="max-width:600px;width:100%;background:#ffffff;border-radius:10px;overflow:hidden">
+<tr><td style="background:{PURPLE};padding:20px 24px;text-align:right">
+  <div style="font-size:20px;font-weight:bold;color:#ffffff">رصد الرؤية</div>
+  <div style="font-size:13px;color:#d9d4f0;margin-top:2px">النشرة الأسبوعية لرؤية عُمان 2040 · {e(label)}</div></td></tr>
+<tr><td style="padding:18px 24px 24px">
+<table width="100%" cellpadding="0" cellspacing="0" role="presentation" dir="rtl">
+{note}<tr><td style="font-size:14px;text-align:right;padding-bottom:6px">{lead_line}</td></tr>
+{f'<tr><td>{overall}</td></tr>' if overall else ''}
+{overview(ov, report) if len(show) > 1 else ''}
+{legis_html}{''.join(parts)}{silent_html}
+<tr><td style="padding:26px 0 0;text-align:center"><a href="{SITE_URL}" style="display:inline-block;background:{PURPLE};color:#ffffff;text-decoration:none;padding:10px 22px;border-radius:6px;font-size:14px;font-weight:bold">كل الأخبار في منصة رصد الرؤية</a></td></tr>
+<tr><td style="padding:18px 0 0;font-size:11px;color:{MUTED};line-height:1.7;text-align:right;border-top:1px solid {LINE}">
+نشرة آلية: تُجمع الأخبار من المصادر العُمانية والعالمية وتُصنّف وفق أولويات رؤية عُمان 2040. يظهر الخبر الذي نشرته أكثر من صحيفة مرة واحدة مع عدد مصادره، والروابط تفتح الخبر في موقع الصحيفة الأصلية.</td></tr>
+</table></td></tr></table></td></tr></table></body></html>"""
+    text = (f"رصد الرؤية — النشرة الأسبوعية ({label})\nالأولويات: {names} — {total} خبرًا\n" + legis_txt + "".join(texts) + f"\nكل الأخبار: {SITE_URL}\n")
     return subject, body, text, total
 
 
