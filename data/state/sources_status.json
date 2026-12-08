@@ -1,19 +1,19 @@
 {
  "omandaily": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://www.omandaily.om/rssFeed/0",
   "errors": [],
   "found": 50,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 23,
-  "kept": 6,
-  "lastNewArticleAt": "2026-12-08T04:30:30+00:00"
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 50,
+  "kept": 20,
+  "lastNewArticleAt": "2026-12-08T18:52:36+00:00"
  },
  "alwatan": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://news.google.com/rss/search?q=site:alwatan.om&hl=ar&gl=OM&ceid=OM:ar",
   "errors": [
@@ -22,25 +22,25 @@
    "https://alwatan.om/rss: RuntimeError: ملف RSS غير صالح: SAXParseException"
   ],
   "found": 100,
-  "new": 12,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
+  "new": 10,
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
   "kept": 0
  },
  "alroya": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://alroya.om/rss",
   "errors": [],
   "found": 120,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 58,
-  "kept": 26,
-  "lastNewArticleAt": "2026-12-08T04:30:30+00:00"
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 101,
+  "kept": 41,
+  "lastNewArticleAt": "2026-12-08T18:52:36+00:00"
  },
  "shabiba": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "page",
   "url": "https://shabiba.com/",
   "errors": [
@@ -48,15 +48,15 @@
    "https://www.shabiba.com/rss: HTTP 404",
    "https://shabiba.com/feed: HTTP 404"
   ],
-  "found": 42,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 14,
-  "kept": 3,
-  "lastNewArticleAt": "2026-12-08T04:30:30+00:00"
+  "found": 45,
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 29,
+  "kept": 7,
+  "lastNewArticleAt": "2026-12-08T18:52:36+00:00"
  },
  "atheer": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://news.google.com/rss/search?q=site:atheer.om&hl=ar&gl=OM&ceid=OM:ar",
   "errors": [
@@ -64,53 +64,53 @@
    "https://atheer.om/feed/: HTTP 404"
   ],
   "found": 100,
-  "new": 23,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "kept": 1,
+  "new": 19,
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "kept": 0,
   "lastNewArticleAt": "2026-12-08T04:30:30+00:00"
  },
  "ona": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://news.google.com/rss/search?q=site:omannews.gov.om&hl=ar&gl=OM&ceid=OM:ar",
   "errors": [
    "https://omannews.gov.om/rss: RuntimeError: ملف RSS غير صالح: SAXParseException",
-   "https://omannews.gov.om/ar/rss: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "https://omannews.gov.om/ar/rss: HTTP 404"
   ],
   "found": 100,
   "new": 0,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
   "kept": 0,
   "lastNewArticleAt": "2026-12-07T08:04:50+00:00"
  },
  "timesofoman": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://timesofoman.com/feed",
   "errors": [],
   "found": 30,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 26,
-  "kept": 8,
-  "lastNewArticleAt": "2026-12-08T04:30:30+00:00"
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 30,
+  "kept": 16,
+  "lastNewArticleAt": "2026-12-08T18:52:36+00:00"
  },
  "omanobserver": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://www.omanobserver.om/rssFeed/home-page",
   "errors": [],
-  "found": 80,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 30,
-  "kept": 13,
-  "lastNewArticleAt": "2026-12-08T04:30:30+00:00"
+  "found": 79,
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 35,
+  "kept": 15,
+  "lastNewArticleAt": "2026-12-08T18:52:36+00:00"
  },
  "muscatdaily": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://news.google.com/rss/search?q=site:muscatdaily.com&hl=en&gl=OM&ceid=OM:en",
   "errors": [
@@ -118,57 +118,57 @@
    "https://muscatdaily.com/feed/: HTTP 403"
   ],
   "found": 100,
-  "new": 0,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
+  "new": 1,
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
   "kept": 0,
   "lastNewArticleAt": "2026-12-07T08:04:50+00:00"
  },
  "gnews_vision_ar": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://news.google.com/rss/search?q=%22%D8%B1%D8%A4%D9%8A%D8%A9+%D8%B9%D9%85%D8%A7%D9%86+2040%22&hl=ar&gl=OM&ceid=OM:ar",
   "errors": [],
   "found": 100,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 1,
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 4,
   "kept": 0,
   "lastNewArticleAt": "2026-11-23T01:51:41+00:00"
  },
  "gnews_vision_en": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://news.google.com/rss/search?q=%22Oman+Vision+2040%22&hl=en&gl=US&ceid=US:en",
   "errors": [],
   "found": 100,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 1,
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 4,
   "kept": 0,
   "lastNewArticleAt": "2026-12-07T13:54:51+00:00"
  },
  "gnews_oman_economy": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://news.google.com/rss/search?q=Oman+economy+OR+investment+OR+%22non-oil%22&hl=en&gl=US&ceid=US:en",
   "errors": [],
   "found": 100,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 17,
-  "kept": 7,
-  "lastNewArticleAt": "2026-12-08T04:30:30+00:00"
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 11,
+  "kept": 1,
+  "lastNewArticleAt": "2026-12-08T18:52:36+00:00"
  },
  "qanoon": {
   "consecutiveFailures": 0,
-  "lastRunAt": "2026-12-08T04:30:30+00:00",
+  "lastRunAt": "2026-12-08T18:52:36+00:00",
   "method": "rss",
   "url": "https://qanoon.om/feed/",
   "errors": [],
   "found": 10,
-  "lastSuccessAt": "2026-12-08T04:30:30+00:00",
-  "new": 0,
-  "kept": 0,
-  "lastNewArticleAt": "2026-12-07T13:54:51+00:00"
+  "lastSuccessAt": "2026-12-08T18:52:36+00:00",
+  "new": 1,
+  "kept": 1,
+  "lastNewArticleAt": "2026-12-08T18:52:36+00:00"
  }
 }
