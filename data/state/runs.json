@@ -342,5 +342,13 @@
   "kept": 71,
   "excluded": 138,
   "duplicates": 4
+ },
+ {
+  "at": "2026-12-13T09:12:03+00:00",
+  "found": 999,
+  "new": 109,
+  "kept": 27,
+  "excluded": 49,
+  "duplicates": 3
  }
 ]
