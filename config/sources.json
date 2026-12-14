@@ -1,5 +1,5 @@
 {
-  "_تعليمات": "قائمة المصادر. لكل مصدر: feeds = روابط RSS/Atom تُجرَّب بالترتيب، و pages = صفحات أخبار تُقرأ عند فشل RSS. linkPattern نمط يجب أن يطابقه رابط الخبر عند قراءة الصفحات. omaniOutlet=true يعني أن أخبار المصدر تُعدّ عمانية ما لم يذكر العنوان بلدًا آخر. publishes = daily أو weekly أو irregular (لحساب تأخر المصدر). active=false لإيقاف المصدر دون حذفه. verifySSL=false لمواقع شهادتها الأمنية ناقصة. رابط Google News بصيغة site:الموقع بديل أخير للصحف التي تحجب القراءة الآلية.",
+  "_تعليمات": "الترتيب: RSS/Atom المباشر، ثم صفحات المصدر، ثم Google News بديل أخير. linkPattern يحدد روابط المقالات. active=false لإيقاف المصدر. omaniOutlet يحدد سياق التصنيف. publishes يحدد حد التأخر. verifySSL=false إعداد قديم لبعض المصادر، لا يُستخدم للمصادر الأخرى.",
   "sources": [
     {
       "id": "qanoon",
@@ -30,7 +30,8 @@
       "publishes": "daily",
       "active": true,
       "feeds": [
-        "https://www.omandaily.om/rssFeed/0"
+        "https://www.omandaily.om/rssFeed/0",
+        "https://news.google.com/rss/search?q=site:omandaily.om&hl=ar&gl=OM&ceid=OM:ar"
       ],
       "pages": [
         "https://www.omandaily.om/"
@@ -53,9 +54,11 @@
         "https://news.google.com/rss/search?q=site:alwatan.om&hl=ar&gl=OM&ceid=OM:ar"
       ],
       "pages": [
-        "https://alwatan.om/"
+        "https://alwatan.om/",
+        "https://alwatan.om/local",
+        "https://alwatan.om/economy"
       ],
-      "linkPattern": "alwatan\\.om/(details|archives|\\d{4})/"
+      "linkPattern": "alwatan\\.om/(?:article/\\d+|(?:details|archives|\\d{4})/)"
     },
     {
       "id": "alroya",
@@ -69,7 +72,8 @@
       "feeds": [
         "https://alroya.om/rss",
         "https://alroya.om/feed",
-        "https://www.alroya.om/rss.xml"
+        "https://www.alroya.om/rss.xml",
+        "https://news.google.com/rss/search?q=site:alroya.om&hl=ar&gl=OM&ceid=OM:ar"
       ],
       "pages": [
         "https://alroya.om/"
@@ -88,7 +92,8 @@
       "feeds": [
         "https://shabiba.com/rss",
         "https://www.shabiba.com/rss",
-        "https://shabiba.com/feed"
+        "https://shabiba.com/feed",
+        "https://news.google.com/rss/search?q=site:shabiba.com&hl=ar&gl=OM&ceid=OM:ar"
       ],
       "pages": [
         "https://shabiba.com/"
@@ -110,9 +115,10 @@
         "https://news.google.com/rss/search?q=site:atheer.om&hl=ar&gl=OM&ceid=OM:ar"
       ],
       "pages": [
-        "https://www.atheer.om/"
+        "https://www.atheer.om/",
+        "https://www.atheer.om/news/"
       ],
-      "linkPattern": "atheer\\.om/archives/\\d+"
+      "linkPattern": "atheer\\.om/(?:archives/\\d+|\\d{4}/\\d{2}/\\d{2}/\\d+(?:/|$))"
     },
     {
       "id": "ona",
@@ -131,8 +137,7 @@
       "pages": [
         "https://omannews.gov.om/"
       ],
-      "linkPattern": "omannews\\.gov\\.om/.*(topics|news)/",
-      "verifySSL": false
+      "linkPattern": "omannews\\.gov\\.om/.*(topics|news)/"
     },
     {
       "id": "timesofoman",
@@ -144,7 +149,8 @@
       "publishes": "daily",
       "active": true,
       "feeds": [
-        "https://timesofoman.com/feed"
+        "https://timesofoman.com/feed",
+        "https://news.google.com/rss/search?q=site:timesofoman.com&hl=en&gl=OM&ceid=OM:en"
       ],
       "pages": [
         "https://timesofoman.com/"
@@ -162,7 +168,8 @@
       "active": true,
       "feeds": [
         "https://www.omanobserver.om/rssFeed/home-page",
-        "https://omanobserver.om/rssFeed/home-page"
+        "https://omanobserver.om/rssFeed/home-page",
+        "https://news.google.com/rss/search?q=site:omanobserver.om&hl=en&gl=OM&ceid=OM:en"
       ],
       "pages": [
         "https://www.omanobserver.om/"
@@ -181,6 +188,7 @@
       "feeds": [
         "https://www.muscatdaily.com/feed/",
         "https://muscatdaily.com/feed/",
+        "https://news.google.com/rss/search?q=site%3Amuscatdaily.com+when%3A7d&hl=en&gl=OM&ceid=OM%3Aen",
         "https://news.google.com/rss/search?q=site:muscatdaily.com&hl=en&gl=OM&ceid=OM:en"
       ],
       "pages": [

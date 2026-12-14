@@ -129,7 +129,8 @@ def label_month(s: date) -> str:
 def compact(a):
     return {
         "id": a["id"], "t": a["title"], "u": a["url"], "s": a["source"], "pub": a.get("publisher"),
-        "d": art_day(a).isoformat(), "st": a["status"], "m": a.get("method", "rules"),
+        "d": art_day(a).isoformat(), "db": "published" if a.get("publishedAt") else "collected",
+        "transport": a.get("transport"), "st": a["status"], "m": a.get("method", "rules"),
         "ty": news_type(a["title"], a.get("excerpt", "")), "lang": a.get("lang", "ar"),
         "p": [x["id"] for x in a.get("priorities", [])], "i": [x["id"] for x in a.get("indicators", [])],
         "k": a.get("terms", [])[:6], "r": a.get("reasons", []), "x": (a.get("excerpt") or "")[:220],
@@ -330,7 +331,8 @@ def main() -> int:
         src_out.append({"id": sid, "nameAr": s["nameAr"], "nameEn": s["nameEn"], "kind": s.get("kind"),
                         "publishes": s.get("publishes"), "active": s.get("active", True), "articles": n_art,
                         "lastArticle": last.isoformat() if last else None, **{k: h.get(k) for k in (
-                            "lastRunAt", "lastSuccessAt", "consecutiveFailures", "method", "url", "errors", "found", "new", "kept")}})
+                            "lastRunAt", "lastSuccessAt", "lastDirectSuccessAt", "consecutiveFailures", "method", "route",
+                            "pageUrls", "url", "errors", "found", "new", "kept", "stale", "latestPublishedAt", "undated")}})
 
     excluded = read_json(STATE / "excluded_recent.json", [])
     runs = read_json(STATE / "runs.json", [])

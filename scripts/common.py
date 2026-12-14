@@ -93,7 +93,9 @@ def save_articles(articles: dict[str, dict]) -> None:
     keep = set()
     for path, rows in shards.items():
         rows.sort(key=lambda a: (a.get("publishedAt") or a["collectedAt"], a["id"]))
-        path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+        tmp = path.with_suffix(path.suffix + ".tmp")
+        tmp.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+        tmp.replace(path)
         keep.add(path)
     for f in ARTICLES.glob("*.jsonl"):
         if f not in keep:

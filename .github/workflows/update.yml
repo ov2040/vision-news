@@ -46,7 +46,7 @@ jobs:
         run: python -m pytest -q tests
 
       - name: جمع الأخبار وتصنيفها
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect)
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) || (github.event_name == 'push' && (contains(toJSON(github.event.commits), 'config/sources.json') || contains(toJSON(github.event.commits), 'scripts/collect.py')))
         run: python scripts/collect.py
 
       - name: الذكاء الاصطناعي (يعمل فقط إن أُضيف مفتاح في الأسرار)
