@@ -8272,5 +8272,831 @@
   "title": "Oman LNG Charts Outlines of New Phase of Growth, Expansion",
   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQVlhuU19XN3otRVpQcnUtTV9TeTdDX1h6OEVuRi1CaTVCYkJPQl9VcWZaS0tHYXF5WDNFNGxMRlBhUDg3OXd2NUVDRGZNWF9KT0duN2RSMXFiNExJ?oc=5",
   "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "على مسافة تحيّة",
+  "url": "https://www.omandaily.om/article/1216909",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "نَرْدُ الديمقراطية على طاولة المصلحة",
+  "url": "https://www.omandaily.om/article/1216908",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "هل أصبح المال العربي نقمة؟!",
+  "url": "https://www.omandaily.om/article/1216907",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "تطوير الدوري العماني لكرة القدم",
+  "url": "https://www.omandaily.om/article/1216904",
+  "why": "excluded_general"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "الانقسامات تشعل الداخل الإسرائيلي اثر سقوط نتنياهو",
+  "url": "https://www.omandaily.om/article/1216902",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "ترامب وشي يسعيان لتحقيق الاستقرار استباقا لعام أكثر اضطرابا",
+  "url": "https://www.omandaily.om/article/1216901",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "حلفاء أوكرانيا: انضمام كييف لـ \"الناتو\" الخيار الأقل تكلفة لضمان أمنها",
+  "url": "https://www.omandaily.om/article/1216900",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "قوات السُّلطان المسلحة تحتفل بيومها السنوي بمحافظة مسقط",
+  "url": "https://www.omandaily.om/article/1216899",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "يخشى كلُّ موت من موتٍ سواه",
+  "url": "https://www.omandaily.om/article/1216898",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "عن الآباء المكروهين والصفح المتأخر!",
+  "url": "https://www.omandaily.om/article/1216897",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "المواطنون: الزيارة السامية تحمل دلالات وطنية وتنموية",
+  "url": "https://www.omandaily.om/article/1216895",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "فيلم «كلارا والشمس».. الروبوت بوصفه بديلا بشريا",
+  "url": "https://www.omandaily.om/article/1216894",
+  "why": "excluded_general"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "استعراضات عسكرية وموسيقية في احتفال القوات المسلحة بيومها المجيد بمحافظتي ظفار ومسندم",
+  "url": "https://www.omandaily.om/article/1216893",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "ملتقى الأسرة العُمانية يناقش تعزيز التربية الإيمانية لمواجهة التحديات المعاصرة",
+  "url": "https://www.omandaily.om/article/1216892",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "محاضرة حول أساسيات استخدام الذكاء الاصطناعي بولاية ثمريت",
+  "url": "https://www.omandaily.om/article/1216883",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "تكريم الفائزين في مسابقة حفظ القرآن الكريم بولاية المضيبي",
+  "url": "https://www.omandaily.om/article/1216886",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "كلية الشرطة الثالث في جائزة \"أكاديمية الشارقة\" للبحوث الأمنية",
+  "url": "https://www.omandaily.om/article/1216882",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "800 فرصة اقتصادية بأكثر من 100 مليون ريال في ملتقى \"نمو ريادي 2026\"",
+  "url": "https://www.omandaily.om/article/1216880",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "قافلة \"نادي رابتر عمان\" تستكشف جمال مسندم",
+  "url": "https://www.omandaily.om/article/1216879",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "كندا تبرم اتفاقية تجارة مع الهند بتنازلات جمركية",
+  "url": "https://www.omandaily.om/article/1216878",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "«البحرين بيرلز» يتوَّج ببطولة عُمان المفتوحة الأولى لكرة الشبكة",
+  "url": "https://www.omandaily.om/article/1216877",
+  "why": "excluded_general"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "المها يتوج بلقب بطولة عُمان النسائية لهوكي الجليد",
+  "url": "https://www.omandaily.om/article/1216876",
+  "why": "excluded_general"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "افتتاح السباق العام للهجانة السلطانية 2026 بعشرين شوطًا",
+  "url": "https://www.omandaily.om/article/1216873",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "اتحاد الكرة يعتمد برامج إعداد المنتخبات الوطنية",
+  "url": "https://www.omandaily.om/article/1216872",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "ختام منافسات كأس مسقط لقفز الحواجز الدولية",
+  "url": "https://www.omandaily.om/article/1216871",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "فوز الشباب وعبري وتعادل النصر وصحم في دوري جندال",
+  "url": "https://www.omandaily.om/article/1216868",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "نادي العامرات يتوّج بدوري الناشئين لكرة السلة للمرة الأولى",
+  "url": "https://www.omandaily.om/article/1216867",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "العين يتوَّج بطلا لكروية نادي إزكي وجرنان وصيفا",
+  "url": "https://www.omandaily.om/article/1216866",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "المضيبي يتجاوز صحم في دوري الشباب",
+  "url": "https://www.omandaily.om/article/1216864",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "تنافس مثير في ختام الملتقى الشتوي للهجن بصحم",
+  "url": "https://www.omandaily.om/article/1216862",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omandaily",
+  "title": "السويق يُتوَّج بمسابقة شمال الباطنة للطائرة النسائية",
+  "url": "https://www.omandaily.om/article/1216861",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "إيطاليا تهزم إسبانيا بثلاثية وتحرز \"مونديال الناشئين\" للمرة الأولى",
+  "url": "https://alroya.om/post/399987/%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%AA%D9%87%D8%B2%D9%85-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%88%D8%AA%D8%AD%D8%B1%D8%B2-%D9%85%D9%88%D9%86%D8%AF%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D9%8A%D9%86-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "بالصور.. السيد بلعرب يرعى الاحتفال بيوم قوات السُّلطان المسلحة في مسقط",
+  "url": "https://alroya.om/post/399986/%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%A8%D9%84%D8%B9%D8%B1%D8%A8-%D9%8A%D8%B1%D8%B9%D9%89-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84-%D8%A8%D9%8A%D9%88%D9%85-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3-%D9%84%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D9%81%D9%8A-%D9%85%D8%B3%D9%82%D8%B7",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "\"باتمان لندن\" يحارب غلاء المعيشة.. وقود مجاني ووجبات مخفضة وسداد للغرامات",
+  "url": "https://alroya.om/post/399985/%D8%A8%D8%A7%D8%AA%D9%85%D8%A7%D9%86-%D9%84%D9%86%D8%AF%D9%86-%D9%8A%D8%AD%D8%A7%D8%B1%D8%A8-%D8%BA%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D8%A9-%D9%88%D9%82%D9%88%D8%AF-%D9%85%D8%AC%D8%A7%D9%86%D9%8A-%D9%88%D9%88%D8%AC%D8%A8%D8%A7%D8%AA-%D9%85%D8%AE%D9%81%D8%B6%D8%A9-%D9%88%D8%B3%D8%AF%D8%A7%D8%AF-%D9%84%D9%84%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "فريق \"لآلئ البحرين\" يتوّج بلقب بطولة عُمان المفتوحة الأولى لكرة الشبكة للسيدات 2026",
+  "url": "https://alroya.om/post/399981/%D9%81%D8%B1%D9%8A%D9%82-%D9%84%D8%A2%D9%84%D8%A6-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D9%8A%D8%AA%D9%88-%D8%AC-%D8%A8%D9%84%D9%82%D8%A8-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%B9-%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-2026",
+  "why": "excluded_general"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "بين قمم رؤوس الجبال... قافلة «نادي رابتر عُمان» تجوب تضاريس مسندم ضمن موسم «الشتاء مسندم»",
+  "url": "https://alroya.om/post/399980/%D8%A8%D9%8A%D9%86-%D9%82%D9%85%D9%85-%D8%B1%D8%A4%D9%88%D8%B3-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D9%84-%D9%82%D8%A7%D9%81%D9%84%D8%A9-%D9%86%D8%A7%D8%AF%D9%8A-%D8%B1%D8%A7%D8%A8%D8%AA%D8%B1-%D8%B9-%D9%85%D8%A7%D9%86-%D8%AA%D8%AC%D9%88%D8%A8-%D8%AA%D8%B6%D8%A7%D8%B1%D9%8A%D8%B3-%D9%85%D8%B3%D9%86%D8%AF%D9%85-%D8%B6%D9%85%D9%86-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%85%D8%B3%D9%86%D8%AF%D9%85",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "\"جمعية السيارات\" تعلن قائمة المشاركين في النسخة الأولى من \"باها عُمان الدولي\"",
+  "url": "https://alroya.om/post/399979/%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B9%D9%84%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D8%A8%D8%A7%D9%87%D8%A7-%D8%B9-%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "السيب والنهضة يُفوتان فرصة تعزيز حظوظ المشاركة القارية",
+  "url": "https://alroya.om/post/399975/%D8%A7%D9%84%D8%B3%D9%8A%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9-%D9%8A-%D9%81%D9%88%D8%AA%D8%A7%D9%86-%D9%81%D8%B1%D8%B5%D8%A9-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D8%B8%D9%88%D8%B8-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D9%8A%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "استمرار انخفاض أسعار الأسماك في الأسواق السمكية",
+  "url": "https://alroya.om/post/399974/%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%B3%D9%85%D9%83%D9%8A%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "بين صلابة التفكير وهشاشة التدبير",
+  "url": "https://alroya.om/post/399973/%D8%A8%D9%8A%D9%86-%D8%B5%D9%84%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D9%83%D9%8A%D8%B1-%D9%88%D9%87%D8%B4%D8%A7%D8%B4%D8%A9-%D8%A7%D9%84%D8%AA%D8%AF%D8%A8%D9%8A%D8%B1",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "أحلام لا تعرف المستحيل",
+  "url": "https://alroya.om/post/399972/%D8%A3%D8%AD%D9%84%D8%A7%D9%85-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B1%D9%81-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%8A%D9%84",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "ظفار يقلب الطاولة على السيب.. والنهضة يتصدر وفنجاء يتجاوز بهلاء",
+  "url": "https://alroya.om/post/399969/%D8%B8%D9%81%D8%A7%D8%B1-%D9%8A%D9%82%D9%84%D8%A8-%D8%A7%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8-%D9%88%D8%A7%D9%84%D9%86%D9%87%D8%B6%D8%A9-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D9%88%D9%81%D9%86%D8%AC%D8%A7%D8%A1-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A8%D9%87%D9%84%D8%A7%D8%A1",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "آيزنكوت ونتنياهو وجهان لنهج الإبادة الجماعية",
+  "url": "https://alroya.om/post/399966/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%88%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D8%AC%D9%87%D8%A7%D9%86-%D9%84%D9%86%D9%87%D8%AC-%D8%A7%D9%84%D8%A5%D8%A8%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D9%8A%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "جولات السلطان المجدّد",
+  "url": "https://alroya.om/post/399964/%D8%AC%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D8%AF-%D8%AF",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "بطلان عضوية إسرائيل في الأمم المتحدة",
+  "url": "https://alroya.om/post/399958/%D8%A8%D8%B7%D9%84%D8%A7%D9%86-%D8%B9%D8%B6%D9%88%D9%8A%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "جولات جلالة السلطان تجعل أيام عُمان كلها أيامًا وطنية",
+  "url": "https://alroya.om/post/399957/%D8%AC%D9%88%D9%84%D8%A7%D8%AA-%D8%AC%D9%84%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%AA%D8%AC%D8%B9%D9%84-%D8%A3%D9%8A%D8%A7%D9%85-%D8%B9-%D9%85%D8%A7%D9%86-%D9%83%D9%84%D9%87%D8%A7-%D8%A3%D9%8A%D8%A7%D9%85-%D8%A7-%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "تتويج كلية الشرطة بجائزة أكاديمية الشارقة للعلوم الشرطية",
+  "url": "https://alroya.om/post/399955/%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%83%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9-%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D9%8A%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "ملتقى الأسرة العُمانية يناقش \"التربية الإيمانية للناشئة في ضوء القيم الإسلامية والتحديات المعاصرة\"",
+  "url": "https://alroya.om/post/399954/%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9-%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%8A%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9-%D9%81%D9%8A-%D8%B6%D9%88%D8%A1-%D8%A7%D9%84%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "الوقف في ظفار يحتاج لعقول اقتصادية وتخطيطية",
+  "url": "https://alroya.om/post/399953/%D8%A7%D9%84%D9%88%D9%82%D9%81-%D9%81%D9%8A-%D8%B8%D9%81%D8%A7%D8%B1-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC-%D9%84%D8%B9%D9%82%D9%88%D9%84-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%88%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7%D9%8A%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "الفخ الإيراني ومأزق الإمبراطورية الأمريكية (3-3)",
+  "url": "https://alroya.om/post/399951/%D8%A7%D9%84%D9%81%D8%AE-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%88%D9%85%D8%A3%D8%B2%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-3-3",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "ذاكرة الأماكن.. حين تعود الخطوات وتسبقنا الذاكرة",
+  "url": "https://alroya.om/post/399950/%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%83%D9%86-%D8%AD%D9%8A%D9%86-%D8%AA%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D8%A8%D9%82%D9%86%D8%A7-%D8%A7%D9%84%D8%B0%D8%A7%D9%83%D8%B1%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "موكب المجد",
+  "url": "https://alroya.om/post/399949/%D9%85%D9%88%D9%83%D8%A8-%D8%A7%D9%84%D9%85%D8%AC%D8%AF",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "\"الإبحار في عُمان\".. دليل فريد يوفر قاعدة معلومات ثرية للبحارة ومُستكشفي السواحل",
+  "url": "https://alroya.om/post/399946/%D8%A7%D9%84%D8%A5%D8%A8%D8%AD%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B9-%D9%85%D8%A7%D9%86-%D8%AF%D9%84%D9%8A%D9%84-%D9%81%D8%B1%D9%8A%D8%AF-%D9%8A%D9%88%D9%81%D8%B1-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%AB%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D8%AD%D8%A7%D8%B1%D8%A9-%D9%88%D9%85-%D8%B3%D8%AA%D9%83%D8%B4%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%A7%D8%AD%D9%84",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "بنك ظفار يطلق حملة للفوز بسيارة \"أودي A3\"",
+  "url": "https://alroya.om/post/399944/%D8%A8%D9%86%D9%83-%D8%B8%D9%81%D8%A7%D8%B1-%D9%8A%D8%B7%D9%84%D9%82-%D8%AD%D9%85%D9%84%D8%A9-%D9%84%D9%84%D9%81%D9%88%D8%B2-%D8%A8%D8%B3%D9%8A%D8%A7%D8%B1%D8%A9-%D8%A3%D9%88%D8%AF%D9%8A-A3",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "\"صحار الدولي\" يحصد جائزة \"بنك العام\" من مجلة \"The Banker\"",
+  "url": "https://alroya.om/post/399941/%D8%B5%D8%AD%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%8A%D8%AD%D8%B5%D8%AF-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%85%D9%86-%D9%85%D8%AC%D9%84%D8%A9-The-Banker",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "\"نوزومي مسقط\" يقدم تجارب متنوعة تجمع بين فنون الطهي الياباني وحفاوة الاستقبال",
+  "url": "https://alroya.om/post/399940/%D9%86%D9%88%D8%B2%D9%88%D9%85%D9%8A-%D9%85%D8%B3%D9%82%D8%B7-%D9%8A%D9%82%D8%AF%D9%85-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A8-%D9%85%D8%AA%D9%86%D9%88%D8%B9%D8%A9-%D8%AA%D8%AC%D9%85%D8%B9-%D8%A8%D9%8A%D9%86-%D9%81%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B7%D9%87%D9%8A-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A-%D9%88%D8%AD%D9%81%D8%A7%D9%88%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "برعاية السيدة حجيجة آل سعيد.. آلاف الزوار يحتفلون بالنسخة العاشرة من مهرجان الصفاء للشواء بحديقة القرم",
+  "url": "https://alroya.om/post/399938/%D8%A8%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A9-%D8%AD%D8%AC%D9%8A%D8%AC%D8%A9-%D8%A2%D9%84-%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B2%D9%88%D8%A7%D8%B1-%D9%8A%D8%AD%D8%AA%D9%81%D9%84%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D9%85%D9%86-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D9%81%D8%A7%D8%A1-%D9%84%D9%84%D8%B4%D9%88%D8%A7%D8%A1-%D8%A8%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D9%85",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "شراكة استراتيجية بين \"شمع للعطور\" و\"مخزن العاصمة\" لتعزيز حضورها بالأسواق",
+  "url": "https://alroya.om/post/399937/%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B4%D9%85%D8%B9-%D9%84%D9%84%D8%B9%D8%B7%D9%88%D8%B1-%D9%88-%D9%85%D8%AE%D8%B2%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AD%D8%B6%D9%88%D8%B1%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "بحر العرب يشهد تعزيزات بحرية أمريكية.. أين تتمركز سفن الإنزال؟",
+  "url": "https://alroya.om/post/399935/%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%8A%D8%B4%D9%87%D8%AF-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2%D8%A7%D8%AA-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%A3%D9%8A%D9%86-%D8%AA%D8%AA%D9%85%D8%B1%D9%83%D8%B2-%D8%B3%D9%81%D9%86-%D8%A7%D9%84%D8%A5%D9%86%D8%B2%D8%A7%D9%84",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "مجلس التعاون: استمرار حصار الحوثيين لتعز جريمة إنسانية",
+  "url": "https://alroya.om/post/399933/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%84%D8%AA%D8%B9%D8%B2-%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "حاكم دبي يعتمد أكبر موازنة للإمارة للأعوام من 2027 إلى 2029",
+  "url": "https://alroya.om/post/399932/%D8%AD%D8%A7%D9%83%D9%85-%D8%AF%D8%A8%D9%8A-%D9%8A%D8%B9%D8%AA%D9%85%D8%AF-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D9%84%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9-%D9%84%D9%84%D8%A3%D8%B9%D9%88%D8%A7%D9%85-%D9%85%D9%86-2027-%D8%A5%D9%84%D9%89-2029",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "الدفاع المدني السعودي يعلن زوال الخطر عن منطقة نجران",
+  "url": "https://alroya.om/post/399931/%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B2%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%AE%D8%B7%D8%B1-%D8%B9%D9%86-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%86%D8%AC%D8%B1%D8%A7%D9%86",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "أزمة الطاقة والعقوبات تضغطان على إيران.. وواشنطن تلوّح باستئناف الحرب",
+  "url": "https://alroya.om/post/399929/%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B6%D8%BA%D8%B7%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D9%84%D9%88-%D8%AD-%D8%A8%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "د. حسين حكم: مهرجان نفط الكويت للأفلام القصيرة منصة نوعية لاكتشاف الطاقات وإثراء السينما الكويتية الجديدة",
+  "url": "https://alroya.om/post/399928/%D8%AF-%D8%AD%D8%B3%D9%8A%D9%86-%D8%AD%D9%83%D9%85-%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%84%D9%84%D8%A3%D9%81%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%B5%D9%8A%D8%B1%D8%A9-%D9%85%D9%86%D8%B5%D8%A9-%D9%86%D9%88%D8%B9%D9%8A%D8%A9-%D9%84%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A7%D8%AA-%D9%88%D8%A5%D8%AB%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B3%D9%8A%D9%86%D9%85%D8%A7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "alroya",
+  "title": "خطاب نواف سلام",
+  "url": "https://alroya.om/post/399927/%D8%AE%D8%B7%D8%A7%D8%A8-%D9%86%D9%88%D8%A7%D9%81-%D8%B3%D9%84%D8%A7%D9%85",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "تلاحم وولاء أبناء محافظة الظاهرة في استقبال جلالةُ السُّلطان منذ ١٢ ساعة",
+  "url": "https://shabiba.com/article/216198-تلاحم-وولا-أبنا-محافظة-الظاهرة-في-استقبال-جلالة-السلطان",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "قوات السُّلطان المسلحة تحتفل بيومها السنوي بمحافظة مسقط",
+  "url": "https://shabiba.com/article/216211-قوات-السلطان-المسلحة-تحتفل-بيومها-السنوي-بمحافظة-مسقط",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "الجزيرة الديناميكية في آيفون 21 قد تحصل على ميزة ذكية",
+  "url": "https://shabiba.com/article/216209-الجزيرة-الديناميكية-في-يفون-21-قد-تحصل-على-ميزة-ذكية",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "سامسونغ تستهدف بيع نحو 230 مليون هاتف في 2027",
+  "url": "https://shabiba.com/article/216208-سامسونغ-تستهدف-بيع-نحو-230-مليون-هاتف-في-2027",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "آلاف الإسرائيليين يتظاهرون ضد حكومة آيزينكوت",
+  "url": "https://shabiba.com/article/216204-لاف-الإسرائيليين-يتظاهرون-ضد-حكومة-يزينكوت",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "نائب الرئيس الأمريكي: تجاهل الأزمات المعيشية قد يقود أمريكا إلى ثورة",
+  "url": "https://shabiba.com/article/216199-نائب-الرئيس-الأمريكي-تجاهل-الأزمات-المعيشية-قد-يقود-أمريكا-إلى-ثورة",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "«الثروة الزراعية» تحدّد موعد تسجيل شركات المستحضرات البيطرية",
+  "url": "https://shabiba.com/article/216202-الثروة-الزراعية-تحدد-موعد-تسجيل-شركات-المستحضرات-البيطرية",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "قيادة قطاع مسندم تحتفل بيوم قوات السلطان المسلحة",
+  "url": "https://shabiba.com/article/216193-قيادة-قطاع-مسندم-تحتفل-بيوم-قوات-السلطان-المسلحة",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "كلية الشرطة تحرز المركز الثالث بجائزة أكاديمية الشارقة للعلوم الشرطية",
+  "url": "https://shabiba.com/article/216189-كلية-الشرطة-تحرز-المركز-الثالث-بجائزة-أكاديمية-الشارقة-للعلوم-الشرطية",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "«الدفاع المدني والإسعاف» تنفّذ برنامجًا للتعامل مع المواد الخطرة بالدقم",
+  "url": "https://shabiba.com/article/216029-الدفاع-المدني-والإسعاف-تنفذ-برنامجا-للتعامل-مع-المواد-الخطرة-بالدقم",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "جلالةُ السُّلطان المُعظّم /حفظهُ اللهُ ورعاهُ/ يزور عددًا من ولايات محافظتي جنوب وشمال الباطنة",
+  "url": "https://shabiba.com/article/216011-جلالة-السلطان-المعظم-حفظه-الله-ورعاه-يزور-عددا-من-ولايات-محافظتي-جنوب-وشمال-الباطنة",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "مضمار الفليج يستضيف 72 شوطًا في السباق العام للهجن",
+  "url": "https://shabiba.com/article/216179-مضمار-الفليج-يستضيف-72-شوطا-في-السباق-العام-للهجن",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "shabiba",
+  "title": "البيض أم الشوفان.. أيهما أفضل لضبط سكر الدم في وجبة الإفطار؟",
+  "url": "https://shabiba.com/article/216200-البيض-أم-الشوفان-أيهما-أفضل-لضبط-سكر-الدم-في-وجبة-الإفطار",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "atheer",
+  "title": "رسميًا: إقرار العقوبات البديلة في سلطنة عُمان",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40SmI2eThXdUNaOEx2eVFvWDlWcFpsYnhTUC1pZW1fZTg0Rk56bVhVelBDYkY1b19JeVU5akdsVDFTVmExRzlpWjV1akJocmNVTFE?oc=5",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "atheer",
+  "title": "كيف يكسب المحكّم الشاب ثقة الأطراف قبل قضيته الأولى؟",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81V2FMX0c5TndSLXZhekVvQUlyZjBLT2M2M1R5UkFwUDI5cHJCcmRiR01KOTc2U25nRXdxNjNUWU1BVmlvdnZzYUdhb0FRUDFBWUE?oc=5",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "atheer",
+  "title": "هل تستطيع مسقط بناء نموذجها الخاص في استقطاب الشركات العالمية؟",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xbS01V05CMUN6eFFaRlIxd1E2MENESGw5Nmk2M01DV3o0OFRzSGltc0pDUFFvMTcxZXVoUGg1bUcyNXV3ZS1rS0lsTW1ubHhZTXc?oc=5",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "atheer",
+  "title": "آيزنكوت: شر خَلَف لشر سَلَف",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQXp4Uk4xMjhjdFNaRm9Sc2Z4N0FobkZNM1pNRUZ2QzRzakpNMVJXcHFUSl82Q2wyNTE2VFFrWEtTYm1DbGtydmZLcVJmcU1QX0E?oc=5",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "atheer",
+  "title": "بإجراءات وقائية وعلاجية: تدشين حقيبة متكاملة لمواجهة التنمر المدرسي",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01aHZSVmR5bWFNN25nYXVoTDBsYThZY0pGWEhjXzZ1NldjLVhJOW5uaXBGdGlZR3RlVVVRTVNqSG5WZXNUaVdPcldoWFhqTnVwQ3c?oc=5",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "ona",
+  "title": "بلدي البريمي يناقش عددًا من الموضوعات التنموية والخدمية",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZYTRkRTAzSEl0SmMwNUhCUHkzbEVfUmhrYzZGLXFIWVpabTM0dWtwcl9Dc3FjSVpTSkw4ZzhhVUN5WW41d2txcHV6RVFtQ2V1NVd2T1Bxd2lrUFc5NnV2ZHVUcw?oc=5",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Singing your way in retirement",
+  "url": "https://timesofoman.com//article/180317-singing-your-way-in-retirement",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Rathnayake-Mendis steal 'Ro-Ko's shine, Sri Lanka beat India by six wickets",
+  "url": "https://timesofoman.com//article/180316-rathnayake-mendis-steal-ro-kos-shine-sri-lanka-beat-india-by-six-wickets",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Indian PM Modi concludes Canada visit, heads to US for G20 Summit in Miami",
+  "url": "https://timesofoman.com//article/180315-indian-pm-modi-concludes-canada-visit-heads-to-us-for-g20-summit-in-miami",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "US and China seek stability at G20 ahead of turbulent year",
+  "url": "https://timesofoman.com//article/180311-us-and-china-seek-stability-at-g20-ahead-of-turbulent-year",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Pain, perseverance and a double-bronze finish",
+  "url": "https://timesofoman.com//article/180308-pain-perseverance-and-a-double-bronze-finish",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Carey, Cummins frustrate New Zealand as Australia escape with a draw in Perth Test",
+  "url": "https://timesofoman.com//article/180306-carey-cummins-frustrate-new-zealand-as-australia-escape-with-a-draw-in-perth-test",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Rohit, Virat centuries power India to 340 against Sri Lanka",
+  "url": "https://timesofoman.com//article/180305-rohit-virat-centuries-power-india-to-340-against-sri-lanka",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Former UK PM Rishi Sunak hints at 2029 re-election bid, says North Yorkshire voters' warmth made decision 'easy'",
+  "url": "https://timesofoman.com//article/180302-former-uk-pm-rishi-sunak-hints-at-2029-re-election-bid-says-north-yorkshire-voters-warmth-made-decision-easy",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Precious metal rates, cricket, and AI dominate India’s search in 2026: Google",
+  "url": "https://timesofoman.com//article/180298-precious-metal-rates-cricket-and-ai-dominate-indias-search-in-2026-google",
+  "why": "excluded_general"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "CII recommends 4% fiscal deficit, Rs12.7 lakh crore capex for Budget 2027-28",
+  "url": "https://timesofoman.com//article/180295-cii-recommends-4-fiscal-deficit-rs127-lakh-crore-capex-for-budget-2027-28",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Belgium faces political uncertainty after gov't resigns over budget deadlock",
+  "url": "https://timesofoman.com//article/180294-belgium-faces-political-uncertainty-after-govt-resigns-over-budget-deadlock",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "timesofoman",
+  "title": "Serbian prosecutors probe deadly blast at explosives factory",
+  "url": "https://timesofoman.com//article/180292-serbian-prosecutors-probe-deadly-blast-at-explosives-factory",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Sultan’s Armed Forces celebrate SAF Day",
+  "url": "https://www.omanobserver.om/article/1201103/oman/sultans-armed-forces-celebrate-saf-day",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Joyful welcome for HM in Al Buraimi and Al Dhahirah",
+  "url": "https://www.omanobserver.om/article/1201100/features/photography/joyful-welcome-for-hm-in-al-buraimi-and-al-dhahirah",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Serbia mourns factory blast victims as death toll rises",
+  "url": "https://www.omanobserver.om/article/1201097/world/europe/serbia-mourns-factory-blast-victims-as-death-toll-rises",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "FPA urges new Israel PM to restore Gaza access",
+  "url": "https://www.omanobserver.om/article/1201098/world/region/fpa-urges-new-israel-pm-to-restore-gaza-access",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Zelensky urges allies not to ignore intensifying Russian attacks",
+  "url": "https://www.omanobserver.om/article/1201096/world/europe/zelensky-urges-allies-not-to-ignore-intensifying-russian-attacks",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Al Nasr stay top as Al Shabab and Ibri secure wins",
+  "url": "https://www.omanobserver.om/article/1201095/sports/football/al-nasr-stay-top-as-al-shabab-and-ibri-secure-wins",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Qurayat stay perfect, Sohar hit 30",
+  "url": "https://www.omanobserver.om/article/1201094/sports/other-sports/qurayat-stay-perfect-sohar-hit-30",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Oman Club, Seeb and Al Amerat Make Winning Starts in Handball League",
+  "url": "https://www.omanobserver.om/article/1201092/sports/other-sports/oman-club-seeb-and-al-amerat-make-winning-starts-in-handball-league",
+  "why": "excluded_general"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Al Maha crowned Oman women’s ice hockey champions",
+  "url": "https://www.omanobserver.om/article/1201091/sports/other-sports/al-maha-crowned-oman-womens-ice-hockey-champions",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Oman’s Numuw Riyadi forum doubles deal pipeline to over RO 100 million",
+  "url": "https://www.omanobserver.om/article/1201085/business/omans-numuw-riyadi-forum-doubles-deal-pipeline-to-over-ro-100-million",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Calendar is running out of pages, not opportunities",
+  "url": "https://www.omanobserver.om/article/1201082/opinion/calendar-is-running-out-of-pages-not-opportunities",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "CSR: A catalyst for Oman’s economic development",
+  "url": "https://www.omanobserver.om/article/1201081/opinion/csr-a-catalyst-for-omans-economic-development",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Trump's G20 to feature Putin on Zoom, dinner with Xi",
+  "url": "https://www.omanobserver.om/article/1201080/opinion/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "India's fading art of handpainted Bollywood posters",
+  "url": "https://www.omanobserver.om/article/1201079/opinion/indias-fading-art-of-handpainted-bollywood-posters",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Oman Botanic Garden offers an experiential landscape narrative",
+  "url": "https://www.omanobserver.om/article/1201078/opinion/oman-botanic-garden-offers-an-experiential-landscape-narrative",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "How a mihrab from Manah found its way into Louvre Abu Dhabi",
+  "url": "https://www.omanobserver.om/article/1201076/features/lifestyle/how-a-mihrab-from-manah-found-its-way-into-louvre-abu-dhabi",
+  "why": "no_oman_context"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "GTA VI scores Game of the Year",
+  "url": "https://www.omanobserver.om/article/1201075/features/lifestyle/gta-vi-scores-game-of-the-year",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "American Pie singer Don McLean dies at 81",
+  "url": "https://www.omanobserver.om/article/1201074/features/music/american-pie-singer-don-mclean-dies-at-81",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "omanobserver",
+  "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
+  "url": "https://www.omanobserver.om/article/1201072/world/europe/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "gnews_oman_economy",
+  "title": "Oman’s Africa Rapprochement and the Opportunities for a New Partnership",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUtFNTJ0Q2FEQjZ6ZFBrX2VwSjB0TGxienZhMkc5Yi1NWl8zQzZLVFBhSWY1VTRPVGwxNzhTNkFHX1FhT2lTdHNlSWp4MW5TUjhfaDlkZW9GOEJYOVczUUpzeG5TNGRVeUF6Y01sUFhYVlpCa0hEUGpaZExIbnNHTThFMTlKTGozdU9nNlAwc2JzWHFOVjBtWkUwQzAxYXh3S254WXlNeUZQdw?oc=5",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "gnews_oman_economy",
+  "title": "CSR: A catalyst for Oman’s economic development",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZmx5RENGRWZobkF0dVJ0dGlmT3c5R1pvUE1iaHpKVWxYZlNqT1N1VmkzTHB1NDdFNzFoQ2doLUp4UHRsOGtzcmk1OHVZU0JNa20taG4xT0psLXNybmY5YzVXUXg2OXg0aGw5VXNORXVkRzUxeG9QT3RDRG5rNlRHWnBKNS1uSm5GeDQtZC1FYXlQc0N6R0RnNGo0ZEM5d9IBWkFVX3lxTE92NmRLWXRxVFdZWExqRzcxUGVLX2x2U3RKeDFpRXhwWmp6eUF3ZzZKT3dtekNjSHBSaUVxVkNFQ0tQSjdkUk5BQW1Tb0lDNXluMWxWMFl4R0ljdw?oc=5",
+  "why": "no_match"
+ },
+ {
+  "t": "2026-12-14T01:11:15+00:00",
+  "source": "gnews_oman_economy",
+  "title": "Potential collaboration opportunities discussed with Oman company",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeThFVEVEVFV0OUJSVVp1d2hRYUpZNzlPV1F4WE8xci1zQWZGZGpuY05rS0RSbmluRzNMWEhJck5tUjM0R3hGQS1aZmp2bkE0UXJ5Y2tFTU12a3pIeVhwTzJxOWZ3WmNRWmlFOWpoeWltek9WcEZBNzVvczZndDg0ZEpMazEtQjU5elpCZTFOeERVbjg4VHVTY0F6eTJ0Rl9G?oc=5",
+  "why": "no_match"
  }
 ]
