@@ -358,5 +358,19 @@
   "kept": 81,
   "excluded": 118,
   "duplicates": 5
+ },
+ {
+  "at": "2026-12-14T07:00:12+00:00",
+  "found": 913,
+  "new": 233,
+  "kept": 44,
+  "excluded": 160,
+  "duplicates": 4,
+  "sources": 13,
+  "direct": 8,
+  "fallback": 2,
+  "aggregator": 3,
+  "failed": 0,
+  "stale": 0
  }
 ]
