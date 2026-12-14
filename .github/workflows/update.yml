@@ -17,6 +17,8 @@ on:
       - "taxonomy/**"
       - "scripts/**"
       - "site/**"
+      - ".github/workflows/update.yml"
+      - "requirements.txt"
 
 permissions:
   contents: write
@@ -33,6 +35,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -45,8 +49,22 @@ jobs:
       - name: فحص القواعد والسكربتات
         run: python -m pytest -q tests
 
+      - name: التحقق من تغييرات مسار الجمع
+        id: collect_changes
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "collect=true" >> "$GITHUB_OUTPUT"
+          elif git diff --name-only "$BEFORE" "$GITHUB_SHA" | grep -E '^(config/|taxonomy/|scripts/collect\.py$|requirements\.txt$|\.github/workflows/update\.yml$)' >/dev/null; then
+            echo "collect=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "collect=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: جمع الأخبار وتصنيفها
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) || (github.event_name == 'push' && (contains(toJSON(github.event.commits), 'config/sources.json') || contains(toJSON(github.event.commits), 'scripts/collect.py')))
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) || (github.event_name == 'push' && steps.collect_changes.outputs.collect == 'true')
         run: python scripts/collect.py
 
       - name: الذكاء الاصطناعي (يعمل فقط إن أُضيف مفتاح في الأسرار)
