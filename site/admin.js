@@ -232,10 +232,10 @@ async function admSources() {
     };
   });
   return `<div class="card"><div class="row"><h2>المصادر</h2><span class="spacer"></span><button class="btn p" id="admSrcSave">حفظ التعديلات</button></div>
-    <p class="muted" style="font-size:13px">روابط RSS تُجرَّب بالترتيب (رابط في كل سطر). لإضافة مصدر جديد كليًا أرسل رابطه لمسؤول النظام.</p>
+    <p class="muted" style="font-size:13px">RSS مباشر، ثم صفحات الموقع، ثم Google News احتياطيًا (رابط في كل سطر). لإضافة مصدر جديد كليًا أرسل رابطه لمسؤول النظام.</p>
     <table class="admt"><thead><tr><th>المصدر</th><th>الحالة</th><th>روابط RSS</th><th>فعّال</th></tr></thead><tbody>
-    ${cfg.sources.map((s) => { const h = health[s.id] || {}; return `<tr><td><b>${esc(s.nameAr)}</b><div class="muted" style="font-size:12px">${esc(s.kind || "")}</div></td>
-      <td style="font-size:13px">${!h.lastRunAt ? "لم يُجرَّب" : h.consecutiveFailures ? `<span class="down">فشل ×${fmt(h.consecutiveFailures)}</span>` : `<span class="up">يعمل</span> (${h.method === "rss" ? "RSS" : "صفحة"})`}</td>
+    ${cfg.sources.map((s) => { const h = health[s.id] || {}; const fallback = h.route === "fallback" || (!h.route && h.url?.includes("news.google.com") && !s.aggregator); const transport = fallback ? "Google News احتياطي" : s.aggregator ? "Google News تجميع" : h.method === "rss" ? "RSS مباشر" : "قراءة الموقع"; const late = h.lastRunAt && Date.now() - Date.parse(h.lastRunAt) > 6 * 3600000; return `<tr><td><b>${esc(s.nameAr)}</b><div class="muted" style="font-size:12px">${esc(s.kind || "")}</div></td>
+      <td style="font-size:13px">${!h.lastRunAt ? "لم يُجرَّب" : h.consecutiveFailures ? `<span class="down">فشل ×${fmt(h.consecutiveFailures)}</span>` : late || h.stale || fallback ? `<span class="down">${late ? "التشغيل متأخر" : h.stale ? "المواد قديمة" : "ربط احتياطي"}</span> (${transport})` : `<span class="up">يعمل</span> (${transport})`}</td>
       <td><textarea data-src="${s.id}" data-f="feeds" dir="ltr" rows="${Math.max(2, s.feeds.length)}" style="width:100%;min-width:280px;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:6px">${esc(s.feeds.join("\n"))}</textarea></td>
       <td><input type="checkbox" data-src="${s.id}" data-f="active" ${s.active !== false ? "checked" : ""}></td></tr>`; }).join("")}</tbody></table></div>`;
 }

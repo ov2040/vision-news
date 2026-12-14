@@ -108,7 +108,7 @@ function newsItem(a, opts = {}) {
     </div>` : "";
   return `<li>
     <a class="h" dir="auto" href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.t)}</a>
-    <div class="m">${opts.noType ? "" : typeChip(a.ty)}<span>${esc(a.pub || srcName(a.s))}</span><span>${dateAr(a.d)}</span>${team && a.st !== "auto" && a.st !== "confirmed" ? `<span class="st ${a.st}">${STATUS[a.st]}</span>` : ""}</div>
+    <div class="m">${opts.noType ? "" : typeChip(a.ty)}<span>${esc(a.pub || srcName(a.s))}</span><span>${dateAr(a.d)}${a.db === "collected" ? " (تاريخ الرصد)" : ""}</span>${team && a.st !== "auto" && a.st !== "confirmed" ? `<span class="st ${a.st}">${STATUS[a.st]}</span>` : ""}</div>
     ${opts.compact || opts.noP ? "" : `<div class="pchips">${chipsP(a.p)}</div>`}
     ${a.x && opts.excerpt !== false && !opts.compact && !a.x.startsWith(a.t.slice(0, 40)) ? `<div class="x" dir="auto">${esc(trim(a.x, 200))}</div>` : ""}
     ${a.ai && showReasons ? `<div class="ai">🤖 ${esc(a.ai)} <span class="muted">(ثقة ${Math.round((a.ac || 0) * 100)}%)</span></div>` : ""}
@@ -480,26 +480,37 @@ async function viewReview(q) {
 function viewSources() {
   const m = S.meta, today = new Date(m.today + "T12:00:00");
   const rows = m.sources.map((s) => {
+    const viaGoogle = s.route === "fallback" || (!s.route && s.url?.includes("news.google.com") && !s.id.startsWith("gnews_"));
+    const aggregator = s.route === "aggregator" || s.id.startsWith("gnews_");
+    const delayed = s.lastRunAt && Date.now() - Date.parse(s.lastRunAt) > 6 * 3600000;
     let dot = "ok-dot", state = "يعمل";
     if (!s.active) { dot = "warn-dot"; state = "موقوف"; }
     else if (!s.lastRunAt) { dot = "warn-dot"; state = "لم يُجرَّب بعد"; }
     else if (s.consecutiveFailures) { dot = "bad-dot"; state = `فشل ${fmt(s.consecutiveFailures)} مرة متتالية`; }
+    else if (delayed) { dot = "warn-dot"; state = "تأخر تشغيل الجمع (أكثر من 6 ساعات)"; }
+    else if (s.stale) { dot = "warn-dot"; state = "اتصال يعمل لكن المواد المسترجعة قديمة"; }
+    else if (viaGoogle) { dot = "warn-dot"; state = "ربط احتياطي — المباشر غير متاح"; }
     else if (s.lastArticle && (today - new Date(s.lastArticle + "T12:00:00")) / 864e5 > (KIND_DAYS[s.publishes] || 3) * 3) { dot = "warn-dot"; state = "يعمل لكن بلا أخبار مرتبطة مؤخرًا"; }
+    const method = viaGoogle ? "Google News (احتياطي)" : aggregator ? "Google News (تجميع)" : s.method === "rss" ? "RSS مباشر" : s.method === "page" ? "قراءة الموقع مباشرة" : "";
+    const dateMeta = s.latestPublishedAt ? `<div class="muted" style="font-size:12px">أحدث مادة مسترجعة: ${dateAr(s.latestPublishedAt)}</div>` : "";
+    const missingDate = s.undated ? `<div class="muted" style="font-size:12px">بلا تاريخ نشر متحقق: ${fmt(s.undated)}</div>` : "";
     return `<tr><td><span class="${dot}"></span><b>${esc(s.nameAr)}</b><div class="muted" style="font-size:12px">${esc(s.kind || "")}</div></td>
-      <td>${state}${s.method ? `<div class="muted" style="font-size:12px">${s.method === "rss" ? "RSS" : "قراءة الصفحة"}</div>` : ""}${(s.consecutiveFailures && s.errors?.length) ? `<div class="err">${esc(s.errors.slice(0, 2).join(" | "))}</div>` : ""}</td>
+      <td>${state}${method ? `<div class="muted" style="font-size:12px">${method}</div>` : ""}${dateMeta}${missingDate}${s.errors?.length ? `<details><summary class="muted">محاولات لم تنجح (${fmt(s.errors.length)})</summary><div class="err">${esc(s.errors.join(" | "))}</div></details>` : ""}</td>
       <td class="n">${fmt(s.articles)}</td><td>${s.lastArticle ? dateAr(s.lastArticle) : "—"}</td><td class="n">${s.found != null ? `${fmt(s.found)} / ${fmt(s.new)} / ${fmt(s.kept)}` : "—"}</td></tr>`;
   }).join("");
   const lr = m.lastRun;
-  return `<h1>المصادر</h1><p class="sub">${lr ? `آخر تشغيل للجمع: ${new Date(lr.at).toLocaleString("ar-OM-u-nu-latn")} — جديد ${fmt(lr.new)}، مرتبط بالرؤية ${fmt(lr.kept)}، مستبعد ${fmt(lr.excluded)}` : "لم يعمل الجمع التلقائي بعد على GitHub."}</p>
+  const delayed = lr && Date.now() - Date.parse(lr.at) > 6 * 3600000;
+  return `<h1>المصادر</h1><p class="sub">${lr ? `آخر تشغيل للجمع: ${new Date(lr.at).toLocaleString("ar-OM-u-nu-latn", {timeZone:"Asia/Muscat"})} — جديد ${fmt(lr.new)}، مرتبط بالرؤية ${fmt(lr.kept)}، مستبعد ${fmt(lr.excluded)}` : "لم يعمل الجمع التلقائي بعد على GitHub."}</p>
+  ${delayed ? '<p class="note">تنبيه: مضت أكثر من 6 ساعات على آخر جمع شامل. تُعرض البيانات المحفوظة سابقًا حتى ينجح التشغيل القادم.</p>' : ""}
   <div class="card tscroll"><table><thead><tr><th>المصدر</th><th>الحالة</th><th class="n">أخبار محتسبة</th><th>آخر خبر مرتبط</th><th class="n">آخر تشغيل: موجود / جديد / مرتبط</th></tr></thead><tbody>${rows}</tbody></table></div>
-  <p class="note" style="margin-top:12px">إضافة مصدر أو إيقافه من الملف <b>config/sources.json</b>. لكل مصدر روابط RSS تُجرَّب بالترتيب، ثم قراءة صفحة الأخبار إن فشلت.</p>`;
+  <p class="note" style="margin-top:12px">الربط: RSS مباشر ← صفحات الموقع ← Google News احتياطيًا. نجاح الاتصال لا يعني حفظ أخبار جديدة؛ التاريخ المفقود يُعرض كتاريخ رصد لا كتاريخ نشر مؤكد.</p>`;
 }
 
 function viewAbout() {
   const m = S.meta;
   return `<div class="card" style="max-width:860px"><h1>عن الرصد</h1>
   <p>رصد إخباري لحراك رؤية عُمان 2040: يجمع الأخبار والمراسيم والقرارات، ويُبقي فقط ما يرتبط بأولويات الرؤية، ويوزعه على الأولويات حتى يعرف مختص كل أولوية ما حدث فيها. البيانات الإحصائية للمؤشرات مكانها داشبورد «مؤشرات الرؤية»، وليست هنا.</p>
-  <h2 style="margin-top:16px">المصادر</h2><p>الصحف العُمانية ووكالة الأنباء، وقانون عُمان للمراسيم والقرارات، وما تنشره المصادر العالمية عن عُمان. يُجمع كل 3 ساعات.</p>
+  <h2 style="margin-top:16px">المصادر</h2><p>الصحف العُمانية ووكالة الأنباء، وقانون عُمان للمراسيم والقرارات، وما تنشره المصادر العالمية عن عُمان. الجمع مجدول كل 3 ساعات، وقد تتأخر الجدولة؛ تعرض صفحة المصادر حالة التدفق الفعلية.</p>
   <h2>التصنيف</h2><ol>
     <li><b>السياق العُماني:</b> ذكر عُمان أو محافظاتها أو مؤسساتها، أو أن الخبر من صحيفة عمانية ولا يتحدث عن بلد آخر.</li>
     <li><b>الأولوية:</b> مصطلحات لكل أولوية؛ للعنوان وزن مضاعف. المراسيم والقرارات تُحفظ دائمًا وتُربط بأولوية التشريع والقضاء والرقابة، إضافة لأي أولوية يمسّها موضوعها.</li>
