@@ -484,5 +484,19 @@
   "aggregator": 3,
   "failed": 0,
   "stale": 0
+ },
+ {
+  "at": "2026-12-18T05:40:27+00:00",
+  "found": 917,
+  "new": 22,
+  "kept": 3,
+  "excluded": 17,
+  "duplicates": 0,
+  "sources": 13,
+  "direct": 8,
+  "fallback": 2,
+  "aggregator": 3,
+  "failed": 0,
+  "stale": 0
  }
 ]
